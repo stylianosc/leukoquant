@@ -89,3 +89,14 @@ demographics*.csv
 leukoquant/external/niftyreg/gpu/lib/libcublas*.so*
 leukoquant/external/niftyreg/gpu/lib/libcusolver*.so*
 leukoquant/external/niftyreg/gpu/lib/libcusparse*.so*
+
+# BaMoS ICBM priors: read at runtime by external/bamos/scripts/BaMoS_WMH_*.sh
+# (reg_aladin/reg_f3d float ICBM_Template; reg_resample warps each tissue prior).
+# Without these, BaMoS fails on a fresh clone, so they are exempt from *.nii.gz.
+!leukoquant/external/bamos/ICBM_Priors/ICBM_Template.nii.gz
+!leukoquant/external/bamos/ICBM_Priors/ICBM_CGM.nii.gz
+!leukoquant/external/bamos/ICBM_Priors/ICBM_DGM.nii.gz
+!leukoquant/external/bamos/ICBM_Priors/ICBM_ECSF.nii.gz
+!leukoquant/external/bamos/ICBM_Priors/ICBM_ICSF.nii.gz
+!leukoquant/external/bamos/ICBM_Priors/ICBM_Out.nii.gz
+!leukoquant/external/bamos/ICBM_Priors/ICBM_WM.nii.gz
