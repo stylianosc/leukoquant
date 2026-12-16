@@ -9,6 +9,12 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 
 ## [Unreleased]
 
+---
+
+## [2.3.2] - 2026-12-16
+
+Release 2.3.2 lets BaMoS run from a fresh clone of the repository. The ICBM priors that the BaMoS script reads had never been committed, so a new install stopped at the BaMoS step; they are now in the repository. They are byte-identical to the copies used for earlier runs, so outputs are unchanged.
+
 ### Fixed
 - BaMoS now runs from a fresh clone. `BaMoS_WMH_200826_local.sh` reads `ICBM_Template.nii.gz` (registered to the T1 by `reg_aladin` and `reg_f3d`) and six tissue priors, `ICBM_{CGM,DGM,ECSF,ICSF,Out,WM}.nii.gz` (warped by `reg_resample`), from `external/bamos/ICBM_Priors/`, but the `*.nii.gz` rule in `.gitignore` had kept all seven out of the repository. They are now committed (36 MB in total, largest 11 MB) under a `.gitignore` exception that names each file. They are byte-identical to the copies used for earlier runs, so results do not change.
 
