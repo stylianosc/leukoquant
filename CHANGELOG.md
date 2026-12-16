@@ -12,8 +12,8 @@ This project adheres to [Semantic Versioning](https://semver.org/spec/v2.0.0.htm
 ### Fixed
 - BaMoS now runs from a fresh clone. `BaMoS_WMH_200826_local.sh` reads `ICBM_Template.nii.gz` (registered to the T1 by `reg_aladin` and `reg_f3d`) and six tissue priors, `ICBM_{CGM,DGM,ECSF,ICSF,Out,WM}.nii.gz` (warped by `reg_resample`), from `external/bamos/ICBM_Priors/`, but the `*.nii.gz` rule in `.gitignore` had kept all seven out of the repository. They are now committed (36 MB in total, largest 11 MB) under a `.gitignore` exception that names each file. They are byte-identical to the copies used for earlier runs, so results do not change.
 
-### Known issues
-- `ICBM_Priors/Priors.nii` is committed truncated (11 MB of the 170 MB its header expects) and cannot be read. Nothing in the pipeline reads it.
+### Removed
+- `external/bamos/ICBM_Priors/Priors.nii`. It was committed in 2.3.0 truncated (11.1 MB of the 170.6 MB its header describes, a 6-volume stack on the ICBM grid) and could not be opened. Nothing in the pipeline read it; BaMoS uses the separate `ICBM_*.nii.gz` priors above.
 
 ---
 
