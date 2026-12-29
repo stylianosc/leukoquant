@@ -1,0 +1,22 @@
+BaMoS / NiftySeg -- Third-Party Attribution
+=============================================
+
+This directory bundles BaMoS (Bayesian Model Selection lesion segmentation)
+and its NiftySeg dependency, originally developed by Carole Sudre, a
+leukoquant coauthor.
+
+  Original source: https://github.com/csudre/BaMoS
+
+Included here as part of leukoquant with the author's permission, under
+leukoquant's Apache-2.0 license (see the top-level LICENSE file). README.md
+lists the changes made for leukoquant.
+
+The programs also contain
+
+  NiftySeg        source/LICENSE.txt
+  libdeflate      MIT licence, source/libdeflate/COPYING
+  zlib            source/zlib/zlib.h, if the system has none
+  exp for 32-bit numbers from the ARM optimized routines
+                  MIT licence, source/seg-lib/_bamos_expf.h
+
+See CITATION.cff for citation information.

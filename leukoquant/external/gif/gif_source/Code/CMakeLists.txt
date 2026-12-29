@@ -1,0 +1,6 @@
+add_subdirectory(Libraries)
+add_subdirectory(Applications)
+option(BUILD_GIF_TESTS "Build the GIF test programs" OFF)
+if(BUILD_GIF_TESTS)
+  add_subdirectory(Tests)
+endif()

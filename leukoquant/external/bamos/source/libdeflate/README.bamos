@@ -1,0 +1,5 @@
+libdeflate 1.27, https://github.com/ebiggers/libdeflate (MIT licence, see COPYING).
+Source: release file libdeflate-1.27.tar.gz, sha256 fd87458fadf2cbac51d66762c81f41ed7c7a2bb42047f3c4e6cb74675bae9c72.
+Only the library is kept here (lib/, common_defs.h, libdeflate.h), unchanged. CMakeLists.txt is ours, because this
+project supports older versions of CMake than the one of libdeflate; it keeps libdeflate's checks of the assembler.
+Used by nifti/znzlib.c to read and write whole .gz files.
